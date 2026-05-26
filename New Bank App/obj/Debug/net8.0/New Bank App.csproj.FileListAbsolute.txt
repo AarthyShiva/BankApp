@@ -1,0 +1,14 @@
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\New Bank App.GeneratedMSBuildEditorConfig.editorconfig
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\New Bank App.AssemblyInfoInputs.cache
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\New Bank App.AssemblyInfo.cs
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\New Bank App.csproj.CoreCompileInputs.cache
+Z:\All_C#\New Bank App\New Bank App\bin\Debug\net8.0\New Bank App.exe
+Z:\All_C#\New Bank App\New Bank App\bin\Debug\net8.0\New Bank App.deps.json
+Z:\All_C#\New Bank App\New Bank App\bin\Debug\net8.0\New Bank App.runtimeconfig.json
+Z:\All_C#\New Bank App\New Bank App\bin\Debug\net8.0\New Bank App.dll
+Z:\All_C#\New Bank App\New Bank App\bin\Debug\net8.0\New Bank App.pdb
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\New Bank App.dll
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\refint\New Bank App.dll
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\New Bank App.pdb
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\New Bank App.genruntimeconfig.cache
+Z:\All_C#\New Bank App\New Bank App\obj\Debug\net8.0\ref\New Bank App.dll
